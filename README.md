@@ -79,7 +79,7 @@
 
     [Service]
     Type=simple
-    User=<ваш-пользователь>
+    User=<имя пользователя>
     WorkingDirectory=/opt/zoo_totem_bot
     ExecStart=/opt/zoo_totem_bot/venv/bin/python -m bot.main
     Restart=on-failure
