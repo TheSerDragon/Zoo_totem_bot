@@ -47,7 +47,7 @@
 
     ```bash
     cd /opt
-    sudo git clone https://github.com/<ваш-username>/zoo_totem_bot.git
+    sudo git clone https://github.com/TheSerDragon/Zoo_totem_bot
     sudo chown -R $USER:$USER zoo_totem_bot
     cd zoo_totem_bot
     ```
